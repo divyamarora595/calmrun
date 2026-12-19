@@ -1,0 +1,2 @@
+Edited src/main.rs: 3 lines changed
+calmrun: 21 redraws became 1 lines, 0 errors kept whole

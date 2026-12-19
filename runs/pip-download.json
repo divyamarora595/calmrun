@@ -1,0 +1,9 @@
+{
+  "command": "python -m pip download --no-deps --no-cache-dir -d pipdl numpy",
+  "raw_frames": 32,
+  "calm_lines": 18,
+  "errors_kept": 0,
+  "raw_bytes": 5944,
+  "seconds": 7.9,
+  "exit_code": 0
+}

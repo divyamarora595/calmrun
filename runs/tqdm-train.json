@@ -1,0 +1,9 @@
+{
+  "command": "python examples/train.py",
+  "raw_frames": 46,
+  "calm_lines": 24,
+  "errors_kept": 0,
+  "raw_bytes": 16223,
+  "seconds": 4.8,
+  "exit_code": 0
+}

@@ -1,0 +1,9 @@
+{
+  "command": "npm install --no-fund --no-audit express typescript eslint",
+  "raw_frames": 15,
+  "calm_lines": 1,
+  "errors_kept": 0,
+  "raw_bytes": 408,
+  "seconds": 2.9,
+  "exit_code": 0
+}

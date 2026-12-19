@@ -1,0 +1,43 @@
+Compiling proc-macro2 v1.0.107
+Compiling quote v1.0.47
+Compiling unicode-ident v1.0.27
+Compiling memchr v2.8.4
+Compiling serde_core v1.0.230
+Compiling regex-syntax v0.8.12
+Compiling serde v1.0.230
+5% Building 1/21: proc-macro2(build.rs), memchr, quote(build.rs), regex-syntax, serde(build.rs), serde_core(build.rs)
+14% Building 3/21: quote(build), memchr, regex-syntax, serde(build.rs), serde_core(build.rs), proc-macro2(build)
+24% Building 5/21: serde_core(build), quote(build), memchr, regex-syntax, serde(build), proc-macro2(build)
+Compiling aho-corasick v1.1.5
+29% Building 6/21: serde_core(build), memchr, aho-corasick, regex-syntax, serde(build), proc-macro2(build)
+33% Building 7/21: serde_core(build), aho-corasick, regex-syntax, serde(build), proc-macro2(build)
+43% Building 9/21: aho-corasick, regex-syntax, serde(build), proc-macro2, serde_core
+52% Building 11/21: aho-corasick, proc-macro2, serde_core
+Compiling syn v3.0.10
+62% Building 13/21: aho-corasick, syn, serde_core
+Compiling regex-automata v0.4.19
+67% Building 14/21: regex-automata, syn, serde_core
+71% Building 15/21: regex-automata, syn
+Compiling serde_derive v1.0.230
+Compiling regex v1.13.2
+81% Building 17/21: regex-automata, serde_derive
+90% Building 19/21: serde
+Compiling c v0.1.0 (c)
+warning: unused dependency `regex`
+--> Cargo.toml:7:1
+|
+7 | regex = "1.13.2"
+| ^^^^^^^^^^^^^^^^
+|
+= note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `regex`
+warning: unused dependency `serde`
+--> Cargo.toml:8:1
+|
+8 | serde = { version = "1.0.230", features = ["derive"] }
+| ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+|
+help: consider removing the dependency on `serde`
+warning: `c` (manifest) generated 2 warnings
+Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.30s
+calmrun: 55 redraws became 42 lines, 0 errors kept whole

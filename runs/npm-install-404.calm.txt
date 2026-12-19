@@ -1,0 +1,9 @@
+npm error code E404
+npm error 404 Not Found - GET https://registry.npmjs.org/this-package-does-not-exist-calmrun-404 - Not found
+npm error 404
+npm error 404  The requested resource 'this-package-does-not-exist-calmrun-404@*' could not be found or you do not have permission to access it.
+npm error 404
+npm error 404 Note that you can also install from a
+npm error 404 tarball, folder, http url, or git url.
+npm error A complete log of this run can be found in: %LOCALAPPDATA%\npm-cache\_logs\2026-12-19T20_58_28_485Z-debug-0.log
+calmrun: 9 redraws became 8 lines, 8 errors kept whole

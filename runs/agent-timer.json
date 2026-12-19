@@ -1,0 +1,9 @@
+{
+  "command": "python examples/agent_timer.py",
+  "raw_frames": 21,
+  "calm_lines": 1,
+  "errors_kept": 0,
+  "raw_bytes": 1250,
+  "seconds": 5.5,
+  "exit_code": 0
+}

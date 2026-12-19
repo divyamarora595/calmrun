@@ -1,0 +1,19 @@
+Collecting numpy
+Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+2% 0.3/12.6 MB ? eta -:--:--
+13% 1.6/12.6 MB 2.6 MB/s eta 0:00:05
+23% 2.9/12.6 MB 2.5 MB/s eta 0:00:04
+31% 3.9/12.6 MB 2.5 MB/s eta 0:00:04
+46% 5.8/12.6 MB 2.6 MB/s eta 0:00:03
+50% 6.3/12.6 MB 2.6 MB/s eta 0:00:03
+63% 7.9/12.6 MB 2.6 MB/s eta 0:00:02
+71% 8.9/12.6 MB 2.5 MB/s eta 0:00:02
+83% 10.5/12.6 MB 2.6 MB/s eta 0:00:01
+91% 11.5/12.6 MB 2.6 MB/s eta 0:00:01
+100% 12.6/12.6 MB 2.6 MB/s eta 0:00:00
+Saved pipdl\numpy-2.5.5-cp312-cp312-win_amd64.whl
+Successfully downloaded numpy
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+calmrun: 32 redraws became 18 lines, 0 errors kept whole

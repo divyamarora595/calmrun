@@ -1,0 +1,9 @@
+{
+  "command": "cargo build",
+  "raw_frames": 55,
+  "calm_lines": 42,
+  "errors_kept": 0,
+  "raw_bytes": 4673,
+  "seconds": 10.8,
+  "exit_code": 0
+}

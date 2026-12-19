@@ -1,0 +1,9 @@
+{
+  "command": "npm install this-package-does-not-exist-calmrun-404",
+  "raw_frames": 9,
+  "calm_lines": 8,
+  "errors_kept": 8,
+  "raw_bytes": 890,
+  "seconds": 1.1,
+  "exit_code": 1
+}

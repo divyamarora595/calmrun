@@ -1,0 +1,9 @@
+{
+  "command": "git clone --progress https://github.com/BurntSushi/ripgrep.git b",
+  "raw_frames": 104,
+  "calm_lines": 25,
+  "errors_kept": 0,
+  "raw_bytes": 5587,
+  "seconds": 4.5,
+  "exit_code": 0
+}

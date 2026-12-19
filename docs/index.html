@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>calmrun report: what a screen reader hears</title>
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Atkinson+Hyperlegible+Next:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0b1112; --glass: rgba(22, 32, 34, .62); --line: rgba(220, 240, 238, .08);
+  --text: #e4ecea; --text-2: #a3b3b0; --muted: #6c7d7a; --teal: #5eead4; --err: #f0a08a;
+  --mono: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 "Atkinson Hyperlegible Next", system-ui, sans-serif; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1;
+  background: radial-gradient(60rem 30rem at 85% -10%, rgba(200, 240, 235, .05), transparent 70%); }
+main { max-width: 1120px; margin: 0 auto; padding: 48px 32px 96px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 500; font-size: 18px; }
+.brand img { width: 32px; height: 32px; }
+.brand span { color: var(--muted); font-weight: 400; font-size: 14px; margin-left: 8px; }
+h1 { font-size: 48px; line-height: 1.1; font-weight: 500; margin: 72px 0 16px; max-width: 18ch; letter-spacing: -.01em; }
+h1 .teal { color: var(--teal); }
+.lede { color: var(--text-2); max-width: 60ch; margin: 0 0 48px; font-size: 18px; }
+.lede code, .cmd, pre { font-family: var(--mono); }
+.legend { display: flex; gap: 24px; color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+.legend i { display: inline-block; width: 2px; height: 12px; margin-right: 8px; vertical-align: -1px; }
+.run { background: var(--glass); backdrop-filter: blur(14px); border: 1px solid var(--line); border-radius: 16px;
+  padding: 20px 24px; margin-bottom: 12px; }
+.run header { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+.cmd { font-size: 14px; color: var(--text); overflow-wrap: anywhere; }
+.tag { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.tape { margin: 16px 0 12px; display: grid; gap: 6px; }
+.tape div { display: flex; gap: 2px; height: 20px; align-items: stretch; flex-wrap: nowrap; overflow: hidden; }
+i.r, .legend .r { width: 2px; flex: none; background: var(--text-2); opacity: .45; }
+i.c, .legend .c { width: 2px; flex: none; background: var(--teal); }
+.counts { margin: 0; color: var(--text-2); font-size: 15px; font-variant-numeric: tabular-nums; }
+.counts b { color: var(--text); font-weight: 600; } .counts b.teal { color: var(--teal); }
+.err { color: var(--err); margin-left: 8px; }
+details { margin-top: 12px; }
+summary { cursor: pointer; color: var(--muted); font-size: 14px; }
+summary:hover { color: var(--text-2); }
+summary:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; border-radius: 4px; }
+pre { font-size: 13px; color: var(--text-2); background: rgba(0,0,0,.25); border-radius: 8px; padding: 12px 16px;
+  white-space: pre-wrap; margin: 8px 0 0; max-height: 320px; overflow: auto; }
+footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+a { color: var(--teal); }
+@media (max-width: 640px) { h1 { font-size: 32px; margin-top: 48px; } main { padding: 32px 16px 64px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><img src="logo.svg" alt="">calmrun<span>report</span></div>
+  <h1>377 spoken updates became <span class="teal">142 lines</span></h1>
+  <p class="lede">Each run below went through <code>calmrun</code> in a real Windows terminal. The grey ticks are the times a visible row changed,
+  which a screen reader like NVDA reads aloud. The teal ticks are the lines calmrun printed instead: one per 10 percent, and every real line and error kept whole.</p>
+  <div class="legend" aria-hidden="true"><span><i class="r"></i>spoken without calmrun</span><span><i class="c"></i>said by calmrun</span></div>
+  
+<article class="run">
+  <header>
+    <code class="cmd">git clone --progress https://github.com/BurntSushi/ripgrep.git b</code>
+    <span class="tag">real</span>
+  </header>
+  <div class="tape" aria-hidden="true">
+    <div class="raw" style="--n:104;--peak:104"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
+    <div class="calm"><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div>
+  </div>
+  <p class="counts"><b>104</b> spoken updates without calmrun, <b class="teal">25</b> with it </p>
+  <details><summary>What calmrun said</summary><pre>Cloning into &#x27;b&#x27;...
+remote: Enumerating objects: 14736, done.
+remote: Counting objects: 43% (244/567)
+remote: Counting objects: 83% (471/567)
+remote: Counting objects: 100% (567/567), done.
+remote: Compressing objects: 100% (266/266), done.
+Receiving objects: 1% (148/14736)
+Receiving objects: 10% (1474/14736)
+Receiving objects: 20% (2948/14736), 1.05 MiB | 2.03 MiB/s
+Receiving objects: 30% (4421/14736), 2.09 MiB | 2.05 MiB/s
+Receiving objects: 40% (5895/14736), 2.09 MiB | 2.05 MiB/s
+Receiving objects: 51% (7516/14736), 2.09 MiB | 2.05 MiB/s
+Receiving objects: 60% (8842/14736), 3.41 MiB | 2.24 MiB/s
+Receiving objects: 72% (10610/14736), 4.51 MiB | 2.22 MiB/s
+Receiving objects: 80% (11789/14736), 4.51 MiB | 2.22 MiB/s
+Receiving objects: 93% (13705/14736), 4.51 MiB | 2.22 MiB/s
+remote: Total 14736 (delta 450), reused 301 (delta 301), pack-reused 14169 (from 3)
+Receiving objects: 100% (14736/14736), 6.19 MiB | 2.30 MiB/s, done.
+Resolving deltas: 7% (720/10284)
+Resolving deltas: 17% (1749/10284)
+Resolving deltas: 30% (3086/10284)
+Resolving deltas: 50% (5142/10284)
+Resolving deltas: 70% (7199/10284)
+Resolving deltas: 84% (8639/10284)
+Resolving deltas: 100% (10284/10284)</pre></details>
+</article>
+<article class="run">
+  <header>
+    <code class="cmd">git clone --progress https://github.com/tqdm/tqdm.git a</code>
+    <span class="tag">real</span>
+  </header>
+  <div class="tape" aria-hidden="true">
+    <div class="raw" style="--n:95;--peak:104"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
+    <div class="calm"><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div>
+  </div>
+  <p class="counts"><b>95</b> spoken updates without calmrun, <b class="teal">23</b> with it </p>
+  <details><summary>What calmrun said</summary><pre>Cloning into &#x27;a&#x27;...
+remote: Enumerating objects: 11100, done.
+remote: Counting objects: 39% (228/584)
+remote: Counting objects: 81% (474/584)
+remote: Counting objects: 100% (584/584), done.
+remote: Compressing objects: 100% (263/263), done.
+Receiving objects: 1% (111/11100)
+Receiving objects: 10% (1110/11100)
+Receiving objects: 20% (2220/11100), 912.01 KiB | 1.61 MiB/s
+Receiving objects: 30% (3330/11100), 2.61 MiB | 1.63 MiB/s
+Receiving objects: 40% (4440/11100), 2.61 MiB | 1.63 MiB/s
+Receiving objects: 50% (5550/11100), 3.79 MiB | 1.80 MiB/s
+Receiving objects: 60% (6660/11100), 4.89 MiB | 1.87 MiB/s
+Receiving objects: 71% (7881/11100), 4.89 MiB | 1.87 MiB/s
+Receiving objects: 80% (8880/11100), 4.89 MiB | 1.87 MiB/s
+Receiving objects: 92% (10212/11100), 4.89 MiB | 1.87 MiB/s
+remote: Total 11100 (delta 505), reused 321 (delta 321), pack-reused 10516 (from 2)
+Receiving objects: 100% (11100/11100), 6.17 MiB | 1.97 MiB/s, done.
+Resolving deltas: 19% (1517/7979)
+Resolving deltas: 33% (2634/7979)
+Resolving deltas: 41% (3272/7979)
+Resolving deltas: 75% (5985/7979)
+Resolving deltas: 100% (7979/7979), done.</pre></details>
+</article>
+<article class="run">
+  <header>
+    <code class="cmd">cargo build</code>
+    <span class="tag">real</span>
+  </header>
+  <div class="tape" aria-hidden="true">
+    <div class="raw" style="--n:55;--peak:104"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
+    <div class="calm"><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div>
+  </div>
+  <p class="counts"><b>55</b> spoken updates without calmrun, <b class="teal">42</b> with it </p>
+  <details><summary>What calmrun said</summary><pre>Compiling proc-macro2 v1.0.107
+Compiling quote v1.0.47
+Compiling unicode-ident v1.0.27
+Compiling memchr v2.8.4
+Compiling serde_core v1.0.230
+Compiling regex-syntax v0.8.12
+Compiling serde v1.0.230
+5% Building 1/21: proc-macro2(build.rs), memchr, quote(build.rs), regex-syntax, serde(build.rs), serde_core(build.rs)
+14% Building 3/21: quote(build), memchr, regex-syntax, serde(build.rs), serde_core(build.rs), proc-macro2(build)
+24% Building 5/21: serde_core(build), quote(build), memchr, regex-syntax, serde(build), proc-macro2(build)
+Compiling aho-corasick v1.1.5
+29% Building 6/21: serde_core(build), memchr, aho-corasick, regex-syntax, serde(build), proc-macro2(build)
+33% Building 7/21: serde_core(build), aho-corasick, regex-syntax, serde(build), proc-macro2(build)
+43% Building 9/21: aho-corasick, regex-syntax, serde(build), proc-macro2, serde_core
+52% Building 11/21: aho-corasick, proc-macro2, serde_core
+Compiling syn v3.0.10
+62% Building 13/21: aho-corasick, syn, serde_core
+Compiling regex-automata v0.4.19
+67% Building 14/21: regex-automata, syn, serde_core
+71% Building 15/21: regex-automata, syn
+Compiling serde_derive v1.0.230
+Compiling regex v1.13.2
+81% Building 17/21: regex-automata, serde_derive
+90% Building 19/21: serde
+Compiling c v0.1.0 (c)
+warning: unused dependency `regex`
+--&gt; Cargo.toml:7:1
+|
+7 | regex = &quot;1.13.2&quot;
+| ^^^^^^^^^^^^^^^^
+|
+= note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `regex`
+warning: unused dependency `serde`
+--&gt; Cargo.toml:8:1
+|
+8 | serde = { version = &quot;1.0.230&quot;, features = [&quot;derive&quot;] }
+| ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+|
+help: consider removing the dependency on `serde`
+warning: `c` (manifest) generated 2 warnings
+Finished `dev` profile [unoptimized + debuginfo] target(s) in 10.30s</pre></details>
+</article>
+<article class="run">
+  <header>
+    <code class="cmd">python examples/train.py</code>
+    <span class="tag">scripted</span>
+  </header>
+  <div class="tape" aria-hidden="true">
+    <div class="raw" style="--n:46;--peak:104"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
+    <div class="calm"><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div>
+  </div>
+  <p class="counts"><b>46</b> spoken updates without calmrun, <b class="teal">24</b> with it </p>
+  <details><summary>What calmrun said</summary><pre>epoch 1: 5% 10/200 [00:00&lt;00:02, 94.45it/s]
+epoch 1: 10% 20/200 [00:00&lt;00:01, 95.10it/s]
+epoch 1: 20% 40/200 [00:00&lt;00:01, 95.00it/s]
+epoch 1: 30% 60/200 [00:00&lt;00:01, 95.75it/s]
+epoch 1: 40% 80/200 [00:00&lt;00:01, 95.18it/s]
+epoch 1: 50% 100/200 [00:01&lt;00:01, 94.89it/s]
+epoch 1: 60% 120/200 [00:01&lt;00:00, 95.23it/s]
+epoch 1: 70% 140/200 [00:01&lt;00:00, 95.51it/s]
+epoch 1: 80% 160/200 [00:01&lt;00:00, 95.25it/s]
+epoch 1: 90% 180/200 [00:01&lt;00:00, 95.56it/s]
+epoch 1: 100% 200/200 [00:02&lt;00:00, 95.37it/s]
+epoch 1 loss 0.900
+epoch 2: 5% 10/200 [00:00&lt;00:01, 96.34it/s]
+epoch 2: 10% 20/200 [00:00&lt;00:01, 95.95it/s]
+epoch 2: 20% 40/200 [00:00&lt;00:01, 95.85it/s]
+epoch 2: 30% 60/200 [00:00&lt;00:01, 95.54it/s]
+epoch 2: 40% 80/200 [00:00&lt;00:01, 95.54it/s]
+epoch 2: 50% 100/200 [00:01&lt;00:01, 95.41it/s]
+epoch 2: 60% 120/200 [00:01&lt;00:00, 95.22it/s]
+epoch 2: 70% 140/200 [00:01&lt;00:00, 95.88it/s]
+epoch 2: 80% 160/200 [00:01&lt;00:00, 95.89it/s]
+epoch 2: 90% 180/200 [00:01&lt;00:00, 95.92it/s]
+epoch 2: 100% 200/200 [00:02&lt;00:00, 96.23it/s]
+epoch 2 loss 0.450</pre></details>
+</article>
+<article class="run">
+  <header>
+    <code class="cmd">python -m pip download --no-deps --no-cache-dir -d pipdl numpy</code>
+    <span class="tag">real</span>
+  </header>
+  <div class="tape" aria-hidden="true">
+    <div class="raw" style="--n:32;--peak:104"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
+    <div class="calm"><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div>
+  </div>
+  <p class="counts"><b>32</b> spoken updates without calmrun, <b class="teal">18</b> with it </p>
+  <details><summary>What calmrun said</summary><pre>Collecting numpy
+Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl.metadata (6.6 kB)
+Downloading numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+2% 0.3/12.6 MB ? eta -:--:--
+13% 1.6/12.6 MB 2.6 MB/s eta 0:00:05
+23% 2.9/12.6 MB 2.5 MB/s eta 0:00:04
+31% 3.9/12.6 MB 2.5 MB/s eta 0:00:04
+46% 5.8/12.6 MB 2.6 MB/s eta 0:00:03
+50% 6.3/12.6 MB 2.6 MB/s eta 0:00:03
+63% 7.9/12.6 MB 2.6 MB/s eta 0:00:02
+71% 8.9/12.6 MB 2.5 MB/s eta 0:00:02
+83% 10.5/12.6 MB 2.6 MB/s eta 0:00:01
+91% 11.5/12.6 MB 2.6 MB/s eta 0:00:01
+100% 12.6/12.6 MB 2.6 MB/s eta 0:00:00
+Saved pipdl\numpy-2.5.5-cp312-cp312-win_amd64.whl
+Successfully downloaded numpy
+[notice] A new release of pip is available: 25.0.1 -&gt; 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip</pre></details>
+</article>
+<article class="run">
+  <header>
+    <code class="cmd">python examples/agent_timer.py</code>
+    <span class="tag">scripted</span>
+  </header>
+  <div class="tape" aria-hidden="true">
+    <div class="raw" style="--n:21;--peak:104"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
+    <div class="calm"><i class="c"></i></div>
+  </div>
+  <p class="counts"><b>21</b> spoken updates without calmrun, <b class="teal">1</b> with it </p>
+  <details><summary>What calmrun said</summary><pre>Edited src/main.rs: 3 lines changed</pre></details>
+</article>
+<article class="run">
+  <header>
+    <code class="cmd">npm install --no-fund --no-audit express typescript eslint</code>
+    <span class="tag">real</span>
+  </header>
+  <div class="tape" aria-hidden="true">
+    <div class="raw" style="--n:15;--peak:104"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
+    <div class="calm"><i class="c"></i></div>
+  </div>
+  <p class="counts"><b>15</b> spoken updates without calmrun, <b class="teal">1</b> with it </p>
+  <details><summary>What calmrun said</summary><pre>added 142 packages in 2s</pre></details>
+</article>
+<article class="run">
+  <header>
+    <code class="cmd">npm install this-package-does-not-exist-calmrun-404</code>
+    <span class="tag">real</span>
+  </header>
+  <div class="tape" aria-hidden="true">
+    <div class="raw" style="--n:9;--peak:104"><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></div>
+    <div class="calm"><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i><i class="c"></i></div>
+  </div>
+  <p class="counts"><b>9</b> spoken updates without calmrun, <b class="teal">8</b> with it <span class="err">8 error lines kept whole</span></p>
+  <details><summary>What calmrun said</summary><pre>npm error code E404
+npm error 404 Not Found - GET https://registry.npmjs.org/this-package-does-not-exist-calmrun-404 - Not found
+npm error 404
+npm error 404  The requested resource &#x27;this-package-does-not-exist-calmrun-404@*&#x27; could not be found or you do not have permission to access it.
+npm error 404
+npm error 404 Note that you can also install from a
+npm error 404 tarball, folder, http url, or git url.
+npm error A complete log of this run can be found in: %LOCALAPPDATA%\npm-cache\_logs\2026-12-19T20_58_28_485Z-debug-0.log</pre></details>
+</article>
+  <footer>8 runs, 6 of them real tools. Made with <a href="https://github.com/divyamarora595/build-day-09">calmrun</a>.</footer>
+</main>
+</body>
+</html>

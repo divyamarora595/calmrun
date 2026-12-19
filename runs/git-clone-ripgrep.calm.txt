@@ -1,0 +1,26 @@
+Cloning into 'b'...
+remote: Enumerating objects: 14736, done.
+remote: Counting objects: 43% (244/567)
+remote: Counting objects: 83% (471/567)
+remote: Counting objects: 100% (567/567), done.
+remote: Compressing objects: 100% (266/266), done.
+Receiving objects: 1% (148/14736)
+Receiving objects: 10% (1474/14736)
+Receiving objects: 20% (2948/14736), 1.05 MiB | 2.03 MiB/s
+Receiving objects: 30% (4421/14736), 2.09 MiB | 2.05 MiB/s
+Receiving objects: 40% (5895/14736), 2.09 MiB | 2.05 MiB/s
+Receiving objects: 51% (7516/14736), 2.09 MiB | 2.05 MiB/s
+Receiving objects: 60% (8842/14736), 3.41 MiB | 2.24 MiB/s
+Receiving objects: 72% (10610/14736), 4.51 MiB | 2.22 MiB/s
+Receiving objects: 80% (11789/14736), 4.51 MiB | 2.22 MiB/s
+Receiving objects: 93% (13705/14736), 4.51 MiB | 2.22 MiB/s
+remote: Total 14736 (delta 450), reused 301 (delta 301), pack-reused 14169 (from 3)
+Receiving objects: 100% (14736/14736), 6.19 MiB | 2.30 MiB/s, done.
+Resolving deltas: 7% (720/10284)
+Resolving deltas: 17% (1749/10284)
+Resolving deltas: 30% (3086/10284)
+Resolving deltas: 50% (5142/10284)
+Resolving deltas: 70% (7199/10284)
+Resolving deltas: 84% (8639/10284)
+Resolving deltas: 100% (10284/10284)
+calmrun: 104 redraws became 25 lines, 0 errors kept whole

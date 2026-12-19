@@ -1,0 +1,9 @@
+{
+  "command": "git clone --progress https://github.com/tqdm/tqdm.git a",
+  "raw_frames": 95,
+  "calm_lines": 23,
+  "errors_kept": 0,
+  "raw_bytes": 5318,
+  "seconds": 5.1,
+  "exit_code": 0
+}
