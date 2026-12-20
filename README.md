@@ -29,7 +29,7 @@ Resolving deltas: 100% (7977/7977), done.
 ## Install
 
 ```
-cargo install --git https://github.com/divyamarora595/build-day-09
+cargo install --git https://github.com/divyamarora595/calmrun
 ```
 
 Works on Windows (ConPTY), macOS and Linux.

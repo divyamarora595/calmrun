@@ -103,7 +103,7 @@ a {{ color: var(--teal); }}
   which a screen reader like NVDA reads aloud. The teal ticks are the lines calmrun printed instead: one per 10 percent, and every real line and error kept whole.</p>
   <div class="legend" aria-hidden="true"><span><i class="r"></i>spoken without calmrun</span><span><i class="c"></i>said by calmrun</span></div>
   {''.join(rows)}
-  <footer>{len(runs)} runs, {sum(not r['scripted'] for r in runs)} of them real tools. Made with <a href="https://github.com/divyamarora595/build-day-09">calmrun</a>.</footer>
+  <footer>{len(runs)} runs, {sum(not r['scripted'] for r in runs)} of them real tools. Made with <a href="https://github.com/divyamarora595/calmrun">calmrun</a>.</footer>
 </main>
 </body>
 </html>

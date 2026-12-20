@@ -3,7 +3,7 @@ name = "calmrun"
 version = "0.1.0"
 description = "Run any command and hear its progress once per 10 percent, not once per frame"
 license = "MIT"
-repository = "https://github.com/divyamarora595/build-day-09"
+repository = "https://github.com/divyamarora595/calmrun"
 edition = "2024"
 
 [dependencies]
